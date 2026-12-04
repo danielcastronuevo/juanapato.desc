@@ -12,7 +12,7 @@
       --g-red:  #e01f2d;  --g-gold: #ffd34d;
     }
     /* el wrap deja lugar arriba para que el sticker sobresalga de la tarjeta (el iframe no deja salir nada) */
-    .gw { position: relative; padding-top: 16px; }
+    .gw { position: relative; padding-top: 20px; }
 
     .gc {
       position: relative;
@@ -44,7 +44,7 @@
 
     /* sticker: sobresale por arriba a la derecha */
     .gs {
-      position: absolute; top: 0; right: 12px; z-index: 2;
+      position: absolute; top: 4px; right: 12px; z-index: 2;
       width: 84px; height: auto;
       transform: rotate(9deg);
       filter: drop-shadow(0 5px 8px rgba(0,0,0,.35)) drop-shadow(0 1px 1px rgba(0,0,0,.25));
@@ -94,9 +94,9 @@
     <img class="gs" src="grinch.webp" alt="">
     <div class="gc">
       <div class="gc__body">
-        <div class="gc__kicker">Robado por el Grinch</div>
+        <div class="gc__kicker">Oferta del día</div>
         <div class="gc__title">¡Precio <em>robado</em>!</div>
-        <p class="gc__sub">Precio por <b>UN par</b> &middot; solo por hoy</p>
+        <p class="gc__sub">Precio especial por <b>UN par</b> &middot; solo hoy</p>
         <div class="gc__pills">
           <span class="gc__pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/></svg>No aplica 2x1</span>
           <span class="gc__pill gc__pill--free"><svg viewBox="0 0 24 24"><rect x="1" y="6" width="14" height="10" rx="1"/><path d="M15 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Envío gratis</span>
